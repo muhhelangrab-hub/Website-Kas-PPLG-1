@@ -1,0 +1,6 @@
+{
+  "name": "Kas PPLG 1",
+  "description": "Aplikasi web manajemen dan transparansi keuangan kelas PPLG 1 dengan sistem akses 4 peran pengguna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
